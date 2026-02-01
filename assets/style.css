@@ -1,0 +1,100 @@
+/* ====== Page background (gris très clair) ====== */
+html, body, .stApp {
+  background: #f4f6f8 !important; /* gris clair */
+}
+
+/* Streamlit containers */
+[data-testid="stAppViewContainer"] {
+  background: #f4f6f8 !important;
+}
+
+.block-container {
+  padding-top: 1.25rem;
+  padding-bottom: 3rem;
+  max-width: 1100px;
+}
+
+
+/* --- Global polish --- */
+.block-container { padding-top: 1.25rem; padding-bottom: 3rem; max-width: 1100px; }
+h1, h2, h3 { letter-spacing: -0.02em; }
+
+/* --- Hero --- */
+.hero {
+  border: 1px solid rgba(255,255,255,0.08);
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(30,125,75,0.35), transparent 60%),
+              radial-gradient(1200px 600px at 90% 0%, rgba(40,160,95,0.18), transparent 55%),
+              linear-gradient(180deg, rgba(16,24,21,0.85), rgba(16,24,21,0.35));
+  border-radius: 18px;
+  padding: 18px 18px 14px 18px;
+  margin: 0 0 16px 0;
+}
+.hero-kicker { opacity: 0.85; font-size: 0.95rem; margin-bottom: 6px; }
+.hero-title { font-size: 2.0rem; font-weight: 750; margin: 0; }
+.hero-sub { opacity: 0.88; margin-top: 8px; line-height: 1.45; }
+
+/* --- Cards --- */
+/* ====== Cards (blanc + effet surélevé) ====== */
+.card {
+  background: #ffffff; /* blanc */
+  border: 1px solid rgba(17, 24, 39, 0.08); /* contour très léger */
+  border-radius: 16px;
+  padding: 14px 14px 12px 14px;
+
+  /* effet “surélevé” */
+  box-shadow:
+    0 10px 24px rgba(17, 24, 39, 0.08),
+    0 2px 6px rgba(17, 24, 39, 0.06);
+}
+/* Donne de l'air sous la barre Streamlit */
+[data-testid="stAppViewContainer"] .block-container {
+  padding-top: 3.2rem !important;  /* ajuste : 2.5 à 4rem selon ton écran */
+}
+
+.card:hover {
+  border-color: rgba(30, 125, 75, 0.35);
+  box-shadow:
+    0 14px 34px rgba(17, 24, 39, 0.10),
+    0 4px 10px rgba(17, 24, 39, 0.08);
+}
+.hero-title { color: #0b1220; } /* plus foncé */
+.hero-kicker, .hero-sub { color: rgba(11, 18, 32, 0.78); }
+
+/* Couleurs texte dans les cards (contraste) */
+.card-title { color: #0f172a; font-weight: 750; margin: 0 0 6px 0; }
+.card-meta  { color: #475569; font-size: 0.92rem; margin-bottom: 8px; }
+.card-body  { color: #1f2937; line-height: 1.55; opacity: 1; }
+
+.card:hover { border-color: rgba(30,125,75,0.55); }
+.card-title { font-weight: 700; margin: 0 0 6px 0; }
+.card-meta { opacity: 0.78; font-size: 0.92rem; margin-bottom: 8px; }
+.card-body { opacity: 0.9; line-height: 1.5; }
+.card-row { display: grid; grid-template-columns: repeat(12, 1fr); gap: 12px; }
+.col-4 { grid-column: span 4; }
+.col-6 { grid-column: span 6; }
+.col-12 { grid-column: span 12; }
+
+/* --- Chips --- */
+.chips { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+/* ====== Chips lisibles sur fond blanc ====== */
+.chip {
+  background: #f1f5f9;
+  border: 1px solid rgba(17, 24, 39, 0.10);
+  color: #334155;
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 0.85rem;
+  opacity: 1;
+}
+
+
+/* --- Inline “ad / partner” box --- */
+.adbox {
+  border: 1px dashed rgba(30,125,75,0.6);
+  border-radius: 16px;
+  padding: 12px 12px 10px 12px;
+  background: rgba(30,125,75,0.08);
+}
+
+/* --- RTL helper (Arabic) --- */
+.rtl { direction: rtl; unicode-bidi: plaintext; }

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "w1",
+    "kind": "Écrit",
+    "title": "Coronavirus en Tunisie, de la crise aux opportunités !",
+    "author": "Samir Meddeb",
+    "date": "2020-05-15",
+    "domain": "Société et modes de vie",
+    "keywords": ["Tunisie", "Covid-19", "résilience", "services publics"],
+    "summary": "Analyse des défis apparus et des réponses sociales/économiques observées pendant la crise, avec une lecture orientée opportunités et transformation."
+  },
+  {
+    "id": "p1",
+    "kind": "Photo",
+    "title": "Sebkhas : zones humides sous pression",
+    "author": "Samir Meddeb",
+    "date": "2020-01-01",
+    "domain": "Nature et environnement",
+    "keywords": ["zones humides", "urbanisation", "eaux pluviales"],
+    "summary": "Des sebkhas se transforment progressivement en zones urbaines, dégradant des zones humides et mettant en péril la santé des populations (Borj Cédria – Soliman)."
+  },
+  {
+    "id": "po1",
+    "kind": "Poster",
+    "title": "Transition territoriale : repères & indicateurs",
+    "author": "Samir Meddeb",
+    "date": "2024-06-01",
+    "domain": "Territoire et aménagement",
+    "keywords": ["aménagement", "indicateurs", "gouvernance"],
+    "summary": "Support de présentation (démo) : structure d’analyse territoriale, objectifs et indicateurs pour piloter la transition."
+  },
+  {
+    "id": "v1",
+    "kind": "Vidéo",
+    "title": "Regards multiples : dialogue interdisciplinaire",
+    "author": "Samir Meddeb",
+    "date": "2024-10-01",
+    "domain": "Culture, sciences et éducation",
+    "keywords": ["dialogue", "interdisciplinaire", "savoirs"],
+    "summary": "Capsule (démo) : pourquoi croiser sciences, culture et territoires pour un avenir durable."
+  }
+]

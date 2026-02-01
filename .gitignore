@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
+
+# DB / data générés
+data/app.db
+data/visits.json
+
+# OS
+.DS_Store
+Thumbs.db
